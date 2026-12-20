@@ -1,0 +1,44 @@
+REPOSITORY NAME
+Redline-Ridge
+
+DESCRIPTION
+A 2D motocross stunt game with 10 tracks, 89 zones, timed jumps, alternate routes and ghost races. Includes an offline PC browser game and an editable Unity 6.5 project.
+
+TOPICS
+unity, csharp, 2d-game, motocross, racing-game, game-development, html5-game
+
+REPO SETUP
+1. Sign in as faisal3233 and create the public repo Redline-Ridge.
+2. Extract RedlineRidge_GitHub.zip. Upload README.md, the screenshots folder and RedlineRidge_Gameplay.mp4 together at the repository root. Keep the screenshots folder intact. Commit the files.
+3. In Releases, create the tag v1.0 on the branch with those files.
+4. Attach the two original ZIPs listed below. Keep their names unchanged and publish the release.
+5. Open the README and test both downloads in a private browser window.
+
+RELEASE TITLE
+Redline Ridge v1.0 — First Public Release
+
+RELEASE NOTES
+Ride ten tracks across 89 zones. Pick the lower cargo route or take the spring, outrun a closing shutter and chase a three-star finish.
+
+Players — RedlineRidge_V13_PC.zip (12.82 MB)
+Extract the ZIP and open index.html in Chrome or Edge. Play offline with a keyboard. Hold W to ride, press Space to jump and C to retry a checkpoint.
+
+Developers — RedlineRidge_V13_Unity_6000.5.2f1.zip (12.47 MB)
+Extract the ZIP and add RedlineRidge to Unity Hub. Open Assets/Scenes/Ridge.unity in Unity 6000.5.2f1.
+
+The release tag is v1.0. The game build is V13. Both downloads start with 0 of 10 missions completed on a fresh profile.
+
+VIDEO TITLE
+Redline Ridge | 2D Motocross Stunts & Precision Jumps | PC Gameplay
+
+VIDEO DESCRIPTION
+Take the spring or land on the lower route? Redline Ridge is a side-scrolling motocross game with 10 tracks, 89 zones and checkpoint retries.
+
+PC game and Unity project
+https://github.com/faisal3233/Redline-Ridge/releases/tag/v1.0
+
+Repository
+https://github.com/faisal3233/Redline-Ridge
+
+Gameplay footage captured from the browser build using simulated keyboard inputs.
+#RedlineRidge #Unity #GameDev #Motocross
